@@ -24,12 +24,15 @@
     "prepublishOnly": "npm run build && npm run typecheck",
     "release": "bumpp"
   },
-  "author": "NeverMore93",
+  "author": "xuli500177 <xuyiliemail@gmail.com>",
+  "contributors": [
+    "NeverMore93"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/NeverMore93/opencode-feishu"
+    "url": "git+https://github.com/xuli500177/opencode-feishu.git"
   },
-  "homepage": "https://github.com/NeverMore93/opencode-feishu#readme",
+  "homepage": "https://github.com/xuli500177/opencode-feishu#readme",
   "dependencies": {
     "@larksuiteoapi/node-sdk": "^1.56.1",
     "https-proxy-agent": "^7.0.6",
